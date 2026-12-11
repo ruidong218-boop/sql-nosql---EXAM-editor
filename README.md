@@ -1,1 +1,1 @@
-# sql-nosql---EXAM-editor
+# sql-nosql-EXAM-editor
